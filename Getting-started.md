@@ -1,7 +1,7 @@
 ## How to create an example gui ##
-First we need to create the gui object where widgets (components on screen) must be added. In Minecraft we would have extended GuiScreen and we would have edited some of its methods to add our features. To use widgets we have to extend a sub-type of GuiScreen called WidgetScreen. This type is necessary if you want to add a widget to your gui. It's what connects the library's Gui system with the Minecraft's one.
+First we need to create the gui object where widgets (components on screen) must be added. In Minecraft we would have extended `GuiScreen` and we would have edited some of its methods to add our features. To use widgets we have to extend a sub-type of `GuiScreen` called `WidgetScreen`. This type is necessary if you want to add a widget to your gui. It's what connects the library's Gui system with the Minecraft's one.
 
-We will start with creating a WidgetScreen object, which will be the entry point to our gui:
+We will start with creating a `WidgetScreen` object, which will be the entry point to our gui:
 
 ```java
 package net.planetgeeks.minecraft.widget;
@@ -83,7 +83,7 @@ We set the size of the textured panel that will contain the label and the button
 ...
 ```
 
-We set the size of the panel because, as said before, the content panel where we are going to add our textured panel comes without a layout. The position of a Widget is by default set to {x=0,y=0}.
+We set the size of the panel because, as said before, the content panel where we are going to add our textured panel comes without a layout. The position of a Widget is by default set to {x=0,y=0}, so the panel will be drawn in the top left corner of the screen.
 
 We do the same with the other widgets, specifying also their position relative to parent widget top left corner.
 
