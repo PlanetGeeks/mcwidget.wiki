@@ -58,7 +58,7 @@ We will see later the method `onScreenResize()` although its function is easy to
 
 Now we have to add our widgets to the screen. 
 
-The screen comes with a default panel called content which have the size of the screen and can be retrieved with `getContentPanel()` method. This is the root widget of our screen and it doesn't have a parent (obviously). The default content panel of `WidgetScreen` is transparent. But if we want to put our widgets in the classic Minecraft panel we have to use a `WidgetGenericPanel` that is a `WidgetPanel` with a background texture that scales automatically when the panel grows or shrinks. 
+The screen comes with a default panel called content which has the size of the screen and can be retrieved with `getContentPanel()` method. This is the root widget of our screen and it doesn't have a parent (obviously). The default content panel of `WidgetScreen` is transparent. But if we want to put our widgets in the classic Minecraft panel we have to use a `WidgetGenericPanel` that is a `WidgetPanel` with a background texture that scales automatically when the panel grows or shrinks. 
 
 So, we create a new `WidgetGenericPanel` and save it. Then we create other two widgets that will be added to the panel created before, respectively a `WidgetLabel` and a `WidgetButton`. 
 
@@ -85,7 +85,7 @@ We set the size of the textured panel that will contain the label and the button
 
 We set the size of the panel because, as said before, the content panel where we are going to add our textured panel comes without a layout. The position of a Widget is by default set to {x=0,y=0}, so the panel will be drawn in the top left corner of the screen.
 
-We do the same with the other widgets, specifying also their position relative to parent widget top left corner.
+We do the same with the other widgets, specifying also their position relative to top left corner parent widget.
 
 ```java
 ...
